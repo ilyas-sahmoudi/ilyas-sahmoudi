@@ -29,5 +29,5 @@ Je m'intéresse à la **cybersécurité défensive** (SOC, détection d'attaques
 ## 📫 Contact
 
 - Portfolio : [ilyassahmoudi-portfolio.vercel.app](https://ilyassahmoudi-portfolio.vercel.app)
-- LinkedIn : [Ilyas Sahmoudi](https://www.linkedin.com/in/ilyas-sahmoudi-a7574a451/)
+- LinkedIn : [Ilyas Sahmoudi](https://www.linkedin.com/in/ilyas-sahmoudi/)
 - Email : ilyassahmoudi.eng@gmail.com
