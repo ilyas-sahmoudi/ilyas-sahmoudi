@@ -9,6 +9,7 @@ Je m'intéresse à la **cybersécurité défensive** (SOC, détection d'attaques
 
 | Projet | Description | Technologies |
 |---|---|---|
+| [Jeu d'échecs](https://github.com/ilyas-sahmoudi/ChessGame) | Mon jeu d'échecs commencé en mai 2026 : contre l'ordinateur, à deux ou en ligne avec un ami, avec une vue 3D | C++, Qt 6, WebSocket |
 | [Log Analyzer](https://github.com/ilyas-sahmoudi/log_analyser_code) | Analyse des logs SSH d'un serveur : 16 357 tentatives de connexion échouées venant de 91 pays, détection du brute force et géolocalisation des IP | Python |
 | [Gestion des étudiants](https://github.com/ilyas-sahmoudi/gestion_etudiants_mern) | Application web de gestion des étudiants (CRUD) avec une API REST | MongoDB, Express, React, Node.js |
 | [Portfolio](https://github.com/ilyas-sahmoudi/Portfolio) | Mon site personnel | HTML, CSS |
@@ -16,6 +17,7 @@ Je m'intéresse à la **cybersécurité défensive** (SOC, détection d'attaques
 ## 🛠️ Compétences
 
 - **Langages :** Python, C, C++, Java, C#, JavaScript
+- **Desktop :** Qt 6 (C++)
 - **Web :** React, Node.js, Express, MongoDB
 - **Sécurité :** analyse de logs, Linux, réseaux
 - **Outils :** Git, GitHub, VS Code, Postman
