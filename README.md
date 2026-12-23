@@ -1,35 +1,36 @@
-# Bonjour, je suis Ilyas Sahmoudi 👋
+# Hi, I'm Ilyas Sahmoudi
 
-Étudiant en 3e année d'Ingénierie Logicielle à l'**ESISA** (Fès, Maroc).
-Je m'intéresse à la **cybersécurité défensive** (SOC, détection d'attaques) et à l'**intelligence artificielle** appliquée à la sécurité.
+Software Engineering student at **ESISA** (Fès, Morocco), moving more and more toward **cybersecurity and AI**.
+I'm interested in defensive security: detecting attacks in logs and building secure web apps.
 
-🔎 Je cherche un **stage de PFE** en cybersécurité ou en IA.
+I'm looking for a **PFE internship** in cybersecurity or AI.
 
-## 🚀 Projets
+## Projects
 
-| Projet | Description | Technologies |
+| Project | What it does | Tech |
 |---|---|---|
-| [Jeu d'échecs](https://github.com/ilyas-sahmoudi/ChessGame) | Mon jeu d'échecs commencé en mai 2026 : contre l'ordinateur, à deux ou en ligne avec un ami, avec une vue 3D | C++, Qt 6, WebSocket |
-| [Log Analyzer](https://github.com/ilyas-sahmoudi/log_analyser_code) | Analyse des logs SSH d'un serveur : 16 357 tentatives de connexion échouées venant de 91 pays, détection du brute force et géolocalisation des IP | Python |
-| [Gestion des étudiants](https://github.com/ilyas-sahmoudi/gestion_etudiants_mern) | Application web de gestion des étudiants (CRUD) avec une API REST | MongoDB, Express, React, Node.js |
-| [Portfolio](https://github.com/ilyas-sahmoudi/Portfolio) | Mon site personnel | HTML, CSS |
+| [SHMD Chess](https://shmd-chess.pages.dev) | Online chess game in the browser: AI with 4 levels, online games with an Elo rating, puzzles, 2D and 3D | C++ (WebAssembly), React, TypeScript, Cloudflare Workers |
+| [ChessGame](https://github.com/ilyas-sahmoudi/ChessGame) | Chess game for Windows that I started in May 2026: against the computer, two players on one PC, or online with a friend, with a 3D board | C++, Qt 6, WebSocket |
+| [Log Analyzer](https://github.com/ilyas-sahmoudi/log_analyser_code) | Reads the SSH logs of a server: 16,357 failed login attempts from 91 countries, brute force detection and IP geolocation | Python |
+| [Student Management App](https://github.com/ilyas-sahmoudi/gestion_etudiants_mern) | Web app to manage students (CRUD) with a REST API and secure login | MongoDB, Express, React, Node.js |
+| [Portfolio](https://github.com/ilyas-sahmoudi/Portfolio) | My personal website | HTML, CSS |
 
-## 🛠️ Compétences
+## Skills
 
-- **Langages :** Python, C, C++, Java, C#, JavaScript
-- **Desktop :** Qt 6 (C++)
-- **Web :** React, Node.js, Express, MongoDB
-- **Sécurité :** analyse de logs, Linux, réseaux
-- **Outils :** Git, GitHub, VS Code, Postman
+- **Languages:** Python, C, C++, Java, C#, JavaScript, TypeScript
+- **Web:** HTML, CSS, React, Node.js, Express, MongoDB, REST APIs
+- **Desktop:** Qt 6 (C++)
+- **Security:** log analysis, Linux, networks
+- **Tools:** Git, GitHub, VS Code, Postman
 
-## 📚 En ce moment
+## Right now
 
-- Parcours *Cyber Security 101* sur TryHackMe
-- Certifications Cisco NetAcad (cybersécurité, réseaux, IA)
-- Prochaine étape : détecter les comportements anormaux avec du machine learning
+- Working through *Cyber Security 101* on TryHackMe
+- Preparing Cisco NetAcad certifications
+- Next step: detecting abnormal behavior with machine learning
 
-## 📫 Contact
+## Contact
 
-- Portfolio : [ilyassahmoudi-portfolio.vercel.app](https://ilyassahmoudi-portfolio.vercel.app)
-- LinkedIn : [Ilyas Sahmoudi](https://www.linkedin.com/in/ilyas-sahmoudi/)
-- Email : ilyassahmoudi.eng@gmail.com
+- Portfolio: [ilyassahmoudi-portfolio.vercel.app](https://ilyassahmoudi-portfolio.vercel.app)
+- LinkedIn: [Ilyas Sahmoudi](https://www.linkedin.com/in/ilyas-sahmoudi/)
+- Email: ilyassahmoudi.eng@gmail.com
